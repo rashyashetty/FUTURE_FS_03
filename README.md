@@ -64,5 +64,8 @@ tailwind.config.js  # Tailwind setup
 - Rounded corners, soft shadows, and minimal typography
 
 ---
+![WhatsApp Image 2025-08-14 at 7 44 19 PM](https://github.com/user-attachments/assets/c876a5bf-4c57-4b76-8ccc-e044f676857b)
+![WhatsApp Image 2025-08-14 at 7 41 41 PM](https://github.com/user-attachments/assets/4d4c0487-e0e1-48ab-b93b-b64c17bf571a)
+![WhatsApp Image 2025-08-14 at 7 40 29 PM](https://github.com/user-attachments/assets/0005c551-03c5-44d6-ba92-c67bb1d30e77)
+![WhatsApp Image 2025-08-14 at 7 40 04 PM](https://github.com/user-attachments/assets/57514d06-21f4-4901-94e7-2bbe49648015)
 
-Made for your assignment: *Rebrand a famous brand's website using AI tools*.
